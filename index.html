@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios - API</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <section>
+        <h2>Lista de Usuários</h2>
+        <div id="usuarios-container"></div>
+    </section>
+
+    <section>
+        <h2>Últimos 3 Posts</h2>
+        <div id="posts-lado-a-lado" class="flex-container"></div>
+    </section>
+
+    <section>
+        <h2>Criar Novo Card</h2>
+        <div class="form-grupo">
+            <input type="text" id="input-titulo" placeholder="Título do post">
+            <textarea id="input-texto" placeholder="Conteúdo do post"></textarea>
+            <button onclick="criarNovoCard()">Criar Card</button>
+        </div>
+        <div id="container-cards-novos" class="grid-cards"></div>
+    </section>
+
+    <section>
+        <h2>Carregar API</h2>
+        <button id="btn-carregar">Carregar Dados</button>
+        <div id="conteudo-extra"></div>
+    </section>
+
+</body>
+</html>

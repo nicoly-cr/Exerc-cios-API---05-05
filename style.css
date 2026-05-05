@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #fff0f6;
+    color: #5a1846;
+}
+
+h1, h2 {
+    color: #d63384;
+    border-bottom: 2px solid #ffc1e3;
+    padding-bottom: 5px;
+}
+
+section {
+    margin-bottom: 30px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(214, 51, 132, 0.1);
+}
+
+.flex-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.post-item {
+    background: #fff9fc;
+    padding: 15px;
+    border: 1px solid #ffc1e3;
+    border-radius: 12px;
+    flex: 1;
+    transition: transform 0.2s;
+}
+
+.post-item:hover {
+    transform: translateY(-5px);
+    border-color: #d63384;
+}
+
+.form-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 350px;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 2px solid #ffc1e3;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #d63384;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card-manual {
+    background-color: #fce4ec;
+    border: 2px dashed #f06292;
+    color: #880e4f;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #d63384;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #ad266d;
+    box-shadow: 0 4px 12px rgba(214, 51, 132, 0.3);
+}
+
+#conteudo-extra {
+    margin-top: 15px;
+    font-weight: italic;
+    color: #d63384;
+}
